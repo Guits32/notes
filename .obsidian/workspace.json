@@ -20,8 +20,33 @@
               "icon": "lucide-file",
               "title": "Integration et livraison continue"
             }
+          },
+          {
+            "id": "af1ba8db7d283338",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.10"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.10"
+            }
+          },
+          {
+            "id": "7d95b8d3d8de8331",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.10.6"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.10.6"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -160,6 +185,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "obsidian-excalidraw-plugin:Create new drawing": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -169,7 +195,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1fe4bdd063445db5",
+  "active": "7d95b8d3d8de8331",
   "lastOpenFiles": [
     "Informatique/Integration et livraison continue.md",
     "Informatique/Openssl.md",

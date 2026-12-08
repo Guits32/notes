@@ -1,0 +1,40 @@
+- eclaircir le sujet de l'instance irun_data
+- essayer de trouver un moyen de tracer les points d'optimisations afin de pouvoir les séquencer
+	- partitonnement des tables dans plusieurs fichier
+- volonter de la part d'Eric de réduire la taille des tables du a des données périmées => implique une modif de conf du futur master mariadb
+- écrire un lexique commun
+- sujet à traiter côté infra:
+	- documentation de notre architeture actuelle du cluster maria
+	- spécification de l'architecture du ou des clusters de mariadb:
+		- il y aurait un sujet côté Eric sur la possibilité de splité en autant de base qu'il y a de schéma
+		- est-ce qu'on rappatrit les bdd nora sur la nouvelle base
+		- commander les machines pour pouvoir faire des benchmarks
+		
+# Sujets à traiter
+
+## Données et optimisation
+
+- **Éclaircir le sujet de l’instance `irun_data`.**  
+- **Tracer les points d’optimisation** afin de pouvoir les **séquencer** :
+  - **Partitionnement** des tables dans plusieurs fichiers.
+- Volonté d’Éric de **réduire la taille des tables** contenant des **données périmées** →  
+  implique une **modification de la configuration** du futur **master MariaDB**.
+
+- **Rédiger un lexique commun** pour harmoniser les termes utilisés.
+
+- **Documenter** l’architecture actuelle du **cluster MariaDB**.
+- **Spécifier** l’architecture du ou des **futurs clusters MariaDB** :
+  - Étudier la **possibilité de scinder les bases** en autant de bases qu’il existe de schémas (sujet porté par Éric).
+  - Déterminer si l’on **rapatrie les bases mariadb existante** sur la nouvelle instance.
+  - **Commander les machines** nécessaires pour **réaliser des benchmarks**.
+- Matthieu R a un outil qui permet d'analyser et corriger la dérive des slaves - cf. ce ticket https://gitlab.i-run.si/data/resources/-/issues/20
+- Faire une liste exhaustive des warnings de mysql master quand il produit ses binlogs
+- On a configuré le mysql en mode non strict car on a des requêtes qui ne suivent pas la bonne syntaxe (ORDER BY A) => qu'est ce qu'on décide sur la nouvelle archi
+
+dictionnaire 	=> définir nos besoins (ex: isolation des schémas, HA, tec...) => validation des yan => etude des technos => archi et transitoire => validation avec yann => commander/installer les machines => test de perfs
+		=> avancer sur le définition du process de migration (suppression des warnings, process brain less de migration, connecteur jdbc, etc...) => correction des problématiques 
+		=> trouver un moyen d'enregister l'activité sur le master - de manière a pouvoir faire des tests de charges - étudier comment freeze en l'état
+		=> documenter les clusters actuels
+		=> réduction de la taille des tables comweb_irun (suppression des vieilles données)
+		=> analyse des optimisations de configuration (ex: partitionnement des tables, etc...)
+						=> migration
